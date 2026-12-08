@@ -1,0 +1,90 @@
+{
+ "environment": {
+  "python": "3.13.16",
+  "tensorflow": "2.21.0",
+  "keras": "3.15.1",
+  "tfds": "4.9.10",
+  "gpu": "Tesla T4",
+  "seed": 42
+ },
+ "results": {
+  "VGG16": {
+   "total_params": 14716227,
+   "trainable_params_FE": 1539,
+   "trainable_params_FT": 7080963,
+   "best_val_acc_FE": 0.9603174328804016,
+   "best_val_acc_FT": 1.0,
+   "selected_stage": "FT",
+   "train_time_FE_s": 533.6309540271759,
+   "train_time_FT_s": 253.73142004013062,
+   "train_time_total_s": 787.3623740673065,
+   "ckpt_FE": "/content/lab3_outputs/models/VGG16_FE_best.keras",
+   "ckpt_FT": "/content/lab3_outputs/models/VGG16_FT_best.keras",
+   "ckpt_selected": "/content/lab3_outputs/models/VGG16_FT_best.keras"
+  },
+  "ResNet50": {
+   "total_params": 23593859,
+   "trainable_params_FE": 6147,
+   "trainable_params_FT": 14959619,
+   "best_val_acc_FE": 0.9861111044883728,
+   "best_val_acc_FT": 1.0,
+   "selected_stage": "FT",
+   "train_time_FE_s": 514.2342326641083,
+   "train_time_FT_s": 248.7436408996582,
+   "train_time_total_s": 762.9778735637665,
+   "ckpt_FE": "/content/lab3_outputs/models/ResNet50_FE_best.keras",
+   "ckpt_FT": "/content/lab3_outputs/models/ResNet50_FT_best.keras",
+   "ckpt_selected": "/content/lab3_outputs/models/ResNet50_FT_best.keras"
+  },
+  "MobileNetV2": {
+   "total_params": 2261827,
+   "trainable_params_FE": 3843,
+   "trainable_params_FT": 1667203,
+   "best_val_acc_FE": 0.9742063283920288,
+   "best_val_acc_FT": 1.0,
+   "selected_stage": "FT",
+   "train_time_FE_s": 452.8662519454956,
+   "train_time_FT_s": 271.9781358242035,
+   "train_time_total_s": 724.8443877696991,
+   "ckpt_FE": "/content/lab3_outputs/models/MobileNetV2_FE_best.keras",
+   "ckpt_FT": "/content/lab3_outputs/models/MobileNetV2_FT_best.keras",
+   "ckpt_selected": "/content/lab3_outputs/models/MobileNetV2_FT_best.keras"
+  },
+  "EfficientNetB0": {
+   "total_params": 4053414,
+   "trainable_params_FE": 3843,
+   "trainable_params_FT": 3133727,
+   "best_val_acc_FE": 0.9484127163887024,
+   "best_val_acc_FT": 0.9980158805847168,
+   "selected_stage": "FT",
+   "train_time_FE_s": 452.7857813835144,
+   "train_time_FT_s": 247.64063906669617,
+   "train_time_total_s": 700.4264204502106,
+   "ckpt_FE": "/content/lab3_outputs/models/EfficientNetB0_FE_best.keras",
+   "ckpt_FT": "/content/lab3_outputs/models/EfficientNetB0_FT_best.keras",
+   "ckpt_selected": "/content/lab3_outputs/models/EfficientNetB0_FT_best.keras"
+  }
+ },
+ "ft_config": {
+  "VGG16": {
+   "unfreeze_from_layer": "block5_conv1",
+   "backbone_layers_unfrozen": 4,
+   "backbone_layers_total": 19
+  },
+  "ResNet50": {
+   "unfreeze_from_layer": "conv5_block1_1_conv",
+   "backbone_layers_unfrozen": 22,
+   "backbone_layers_total": 175
+  },
+  "MobileNetV2": {
+   "unfreeze_from_layer": "block_13_expand",
+   "backbone_layers_unfrozen": 25,
+   "backbone_layers_total": 154
+  },
+  "EfficientNetB0": {
+   "unfreeze_from_layer": "block6a_expand_conv",
+   "backbone_layers_unfrozen": 59,
+   "backbone_layers_total": 238
+  }
+ }
+}

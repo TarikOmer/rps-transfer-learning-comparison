@@ -1,0 +1,5 @@
+model,input,preprocess_input,head,batch,optimizer,lr_FE,epochs_FE,lr_FT,epochs_FT,unfrozen_from,backbone_layers_trainable_FT,loss,seed
+VGG16,224×224×3,vgg16,"GAP → Dropout(0.3) → Dense(3, softmax)",32,Adam,0.0001,15,1e-05,8,block5_conv1,4/19,sparse categorical CE,42
+ResNet50,224×224×3,resnet,"GAP → Dropout(0.3) → Dense(3, softmax)",32,Adam,0.0001,15,1e-05,8,conv5_block1_1_conv,22/175,sparse categorical CE,42
+MobileNetV2,224×224×3,mobilenet_v2,"GAP → Dropout(0.3) → Dense(3, softmax)",32,Adam,0.0001,15,1e-05,8,block_13_expand,25/154,sparse categorical CE,42
+EfficientNetB0,224×224×3,efficientnet,"GAP → Dropout(0.3) → Dense(3, softmax)",32,Adam,0.0001,15,1e-05,8,block6a_expand_conv,59/238,sparse categorical CE,42

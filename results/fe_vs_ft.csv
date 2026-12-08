@@ -1,0 +1,9 @@
+model,stage,val_acc,test_acc,test_macro_f1
+VGG16,FE,0.9603,0.7177,0.6869
+VGG16,FT,1.0,0.8468,0.8382
+ResNet50,FE,0.9861,0.8091,0.7986
+ResNet50,FT,1.0,0.9516,0.9508
+MobileNetV2,FE,0.9742,0.7823,0.7489
+MobileNetV2,FT,1.0,0.8656,0.8599
+EfficientNetB0,FE,0.9484,0.7392,0.682
+EfficientNetB0,FT,0.998,0.9462,0.9452

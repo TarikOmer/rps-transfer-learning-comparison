@@ -1,0 +1,5 @@
+,train,validation,test (official)
+rock,683,157,124
+paper,668,172,124
+scissors,665,175,124
+total,2016,504,372
