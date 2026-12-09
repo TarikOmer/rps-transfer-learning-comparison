@@ -1,0 +1,11 @@
+{
+ "classes": [
+  "rock",
+  "paper",
+  "scissors"
+ ],
+ "test_accuracy": 0.9516129032258065,
+ "test_macro_f1": 0.951044356609574,
+ "keras": "3.15.1",
+ "tensorflow": "2.21.0"
+}
